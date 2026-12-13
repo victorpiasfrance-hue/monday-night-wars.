@@ -55,11 +55,11 @@
       "source": "https://wrestlenomics.com/2023/12/16/monday-night-wars-data-wcw-nitro-vs-wwf-raw/"
     },
     {
-      "date": "1998-11-02",
       "label": "THE LONG REVERSAL",
       "title": "Raw pulls away",
       "description": "Wrestlenomics identifies November 1998 as the beginning of Raw's sustained run ahead of Nitro. This marker is month-level context, not a claim about a specific weekly rating.",
-      "source": "https://wrestlenomics.com/2023/12/16/monday-night-wars-data-wcw-nitro-vs-wwf-raw/"
+      "source": "https://wrestlenomics.com/2023/12/16/monday-night-wars-data-wcw-nitro-vs-wwf-raw/",
+      "month": "1998-11"
     },
     {
       "date": "2001-03-26",
