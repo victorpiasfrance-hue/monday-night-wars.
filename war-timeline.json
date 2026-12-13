@@ -1,0 +1,83 @@
+{
+  "title": "Monday Night Wars — sourced timeline layer",
+  "date_range": {
+    "start": "1995-09-04",
+    "end": "2001-03-26",
+    "interval": "Monday",
+    "positions": 291
+  },
+  "ratings_methodology": {
+    "primary_source": "https://wrestlenomics.com/2023/12/16/monday-night-wars-data-wcw-nitro-vs-wwf-raw/",
+    "metric": "Historical cable rating: percentage of households with the network watching the show.",
+    "comparison_rule": "Compare only weeks when Raw and Nitro aired head-to-head in their normal time slots.",
+    "caution": "Do not substitute modern P2+ or P18-49 figures for historical cable ratings. Older fan-compiled tables do not consistently match Nielsen-derived data.",
+    "verified_findings": [
+      {
+        "finding": "Nitro led Raw for 83 consecutive head-to-head weeks.",
+        "start": "1996-06-17",
+        "end": "1998-04-13",
+        "source": "https://wrestlenomics.com/2023/12/16/monday-night-wars-data-wcw-nitro-vs-wwf-raw/"
+      },
+      {
+        "finding": "Nitro's lead among viewers aged 18–49 lasted 85 weeks.",
+        "source": "https://wrestlenomics.com/2023/12/16/monday-night-wars-data-wcw-nitro-vs-wwf-raw/"
+      },
+      {
+        "finding": "Raw won 23 of the first 24 weeks among viewers aged 2–17.",
+        "source": "https://wrestlenomics.com/2023/12/16/monday-night-wars-data-wcw-nitro-vs-wwf-raw/"
+      },
+      {
+        "finding": "Nitro led among viewers aged 50+ in 149 of 150 weeks from January 1996 to May 1998.",
+        "source": "https://wrestlenomics.com/2023/12/16/monday-night-wars-data-wcw-nitro-vs-wwf-raw/"
+      }
+    ]
+  },
+  "milestones": [
+    {
+      "date": "1995-09-04",
+      "label": "THE OPENING BELL",
+      "title": "Nitro arrives",
+      "description": "WCW Monday Nitro debuts, creating the weekly head-to-head contest with WWF Monday Night Raw.",
+      "source": "https://www.youtube.com/playlist?list=PLIfr8r22OVa2VmJWKzu_3GeEVE_OTh92s"
+    },
+    {
+      "date": "1996-06-17",
+      "label": "THE MOMENTUM SHIFT",
+      "title": "Nitro's 83-week run begins",
+      "description": "Wrestlenomics' Nielsen-derived cable-rating comparison marks the start of Nitro's 83 consecutive head-to-head wins.",
+      "source": "https://wrestlenomics.com/2023/12/16/monday-night-wars-data-wcw-nitro-vs-wwf-raw/"
+    },
+    {
+      "date": "1998-04-13",
+      "label": "THE STREAK ENDS",
+      "title": "Raw takes the lead",
+      "description": "Raw ends Nitro's 83-week cable-rating streak in a head-to-head week.",
+      "source": "https://wrestlenomics.com/2023/12/16/monday-night-wars-data-wcw-nitro-vs-wwf-raw/"
+    },
+    {
+      "date": "1998-11-02",
+      "label": "THE LONG REVERSAL",
+      "title": "Raw pulls away",
+      "description": "Wrestlenomics identifies November 1998 as the beginning of Raw's sustained run ahead of Nitro. This marker is month-level context, not a claim about a specific weekly rating.",
+      "source": "https://wrestlenomics.com/2023/12/16/monday-night-wars-data-wcw-nitro-vs-wwf-raw/"
+    },
+    {
+      "date": "2001-03-26",
+      "label": "THE FINAL TRANSMISSION",
+      "title": "Nitro signs off",
+      "description": "The final Monday Nitro airs. Wrestlenomics notes Nitro won the final night among viewers aged 50+; that demographic result must not be presented as the overall ratings winner.",
+      "source": "https://wrestlenomics.com/2023/12/16/monday-night-wars-data-wcw-nitro-vs-wwf-raw/"
+    }
+  ],
+  "video_references": [
+    {
+      "date": "1998-01-19",
+      "title": "Raw vs Nitro — Reliving The War, Episode 117",
+      "youtube_video_id": "dRAKmIK1Qtk",
+      "url": "https://www.youtube.com/watch?v=dRAKmIK1Qtk",
+      "source": "Wrestling Bios",
+      "note": "Episode description covers WWF Raw's Mike Tyson announcement and WCW Nitro's build toward Souled Out."
+    }
+  ],
+  "series_playlist": "https://www.youtube.com/playlist?list=PLIfr8r22OVa2VmJWKzu_3GeEVE_OTh92s"
+}
